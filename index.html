@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowShop — Film & Musik Digital</title>
+  <meta name="description" content="Belanja produk digital film dan musik di FlowShop.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand-mark">F</span>
+        <span>FlowShop</span>
+      </a>
+      <nav class="nav-links" aria-label="Menu utama">
+        <a href="#produk">Produk</a>
+        <a href="#cara">Cara Beli</a>
+      </nav>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Buka keranjang">
+        Keranjang <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Hiburan digital pilihan</span>
+          <h1>Temukan Film & Musik Favoritmu</h1>
+          <p>Beli produk digital dengan mudah dan nikmati hiburan favoritmu langsung dari WhatsApp.</p>
+          <a class="button" href="#produk">Lihat Produk</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="play">▶</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="produk">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Katalog</span>
+            <h2>Produk Terbaru</h2>
+          </div>
+          <div class="filters">
+            <label class="search-wrap">
+              <span class="sr-only">Cari produk</span>
+              <input id="searchInput" type="search" placeholder="Cari produk...">
+            </label>
+            <select id="categoryFilter" aria-label="Filter kategori">
+              <option value="all">Semua kategori</option>
+              <option value="Film">Film</option>
+              <option value="Musik">Musik</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section steps" id="cara">
+      <div class="container">
+        <span class="eyebrow">Mudah & cepat</span>
+        <h2>Cara Membeli</h2>
+        <div class="step-grid">
+          <article><span>1</span><h3>Pilih Produk</h3><p>Tambah film atau musik pilihan ke keranjang.</p></article>
+          <article><span>2</span><h3>Checkout</h3><p>Pesanan dikirim ke WhatsApp untuk konfirmasi.</p></article>
+          <article><span>3</span><h3>Lakukan Pembayaran</h3><p>Ikuti instruksi pembayaran dari admin.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Keranjang</h2>
+      <button id="closeCart" type="button" aria-label="Tutup keranjang">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="total"><span>Total</span><strong id="cartTotal">Rp0</strong></div>
+      <button class="button checkout" id="checkoutButton" type="button">Checkout via WhatsApp</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer>
+    <div class="container footer-content">
+      <div><strong>FlowShop</strong><p>Hiburan digital, lebih mudah.</p></div>
+      <p>© 2026 FlowShop</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
